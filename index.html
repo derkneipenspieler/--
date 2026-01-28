@@ -38,7 +38,7 @@
         // Sucht nach logo.png. Wenn nicht vorhanden -> Bierkrug Fallback
         const Logo = ({ className = "w-10 h-10" }) => {
             const [imgError, setImgError] = useState(false);
-            const logoPath = "logo.jpg"; // Ändere dies, falls dein Hauptlogo anders heißt
+            const logoPath = "Logo.jpg"; // Ändere dies, falls dein Hauptlogo anders heißt
 
             return (
                 <div className={`relative flex items-center justify-center rounded-xl overflow-hidden shadow-lg ${className}`}>
@@ -287,4 +287,5 @@
         root.render(<App />);
     </script>
 </body>
+
 </html>
